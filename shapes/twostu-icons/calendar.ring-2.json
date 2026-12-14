@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "canvas": {
+    "width": 24,
+    "height": 24
+  },
+  "shapes": [
+    {
+      "name": "calendar.ring-2",
+      "fill": "#000000",
+      "symmetry": false,
+      "circles": [
+        {
+          "id": "c1",
+          "x": 15.1,
+          "y": 2.2,
+          "r": 0.9,
+          "mode": "convex"
+        },
+        {
+          "id": "c2",
+          "x": 15.1,
+          "y": 3.3,
+          "r": 0.9,
+          "mode": "convex"
+        }
+      ]
+    }
+  ]
+}

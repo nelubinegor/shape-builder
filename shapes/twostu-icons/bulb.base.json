@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "canvas": {
+    "width": 24,
+    "height": 24
+  },
+  "shapes": [
+    {
+      "name": "bulb.base",
+      "fill": "#000000",
+      "symmetry": false,
+      "circles": [
+        {
+          "id": "c1",
+          "x": 10.2,
+          "y": 18.5,
+          "r": 0.7,
+          "mode": "convex"
+        },
+        {
+          "id": "c2",
+          "x": 13.8,
+          "y": 18.5,
+          "r": 0.7,
+          "mode": "convex"
+        },
+        {
+          "id": "c3",
+          "x": 13.7,
+          "y": 19.769,
+          "r": 0.8,
+          "mode": "convex"
+        },
+        {
+          "id": "c4",
+          "x": 12.804,
+          "y": 21,
+          "r": 0.9,
+          "mode": "convex"
+        },
+        {
+          "id": "c5",
+          "x": 11.196,
+          "y": 21,
+          "r": 0.9,
+          "mode": "convex"
+        },
+        {
+          "id": "c6",
+          "x": 10.3,
+          "y": 19.769,
+          "r": 0.8,
+          "mode": "convex"
+        }
+      ]
+    }
+  ]
+}

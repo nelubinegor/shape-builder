@@ -6,44 +6,44 @@
   },
   "shapes": [
     {
-      "name": "calendar.page",
+      "name": "bulb",
       "fill": "#000000",
       "symmetry": false,
       "circles": [
         {
           "id": "c1",
-          "x": 3.7,
-          "y": 9.2,
-          "r": 0.7,
+          "x": 12,
+          "y": 7.3,
+          "r": 5.3,
           "mode": "convex"
         },
         {
           "id": "c2",
-          "x": 20.3,
-          "y": 9.2,
-          "r": 0.7,
-          "mode": "convex"
+          "x": 20.9,
+          "y": 15,
+          "r": 6,
+          "mode": "concave"
         },
         {
           "id": "c3",
-          "x": 20,
-          "y": 16.086,
-          "r": 1,
+          "x": 13.9,
+          "y": 15.6,
+          "r": 0.8,
           "mode": "convex"
         },
         {
           "id": "c4",
-          "x": 15.586,
-          "y": 20.5,
-          "r": 1,
+          "x": 10.1,
+          "y": 15.6,
+          "r": 0.8,
           "mode": "convex"
         },
         {
           "id": "c5",
-          "x": 5,
-          "y": 19.5,
-          "r": 2,
-          "mode": "convex"
+          "x": 3.1,
+          "y": 15,
+          "r": 6,
+          "mode": "concave"
         }
       ]
     }
