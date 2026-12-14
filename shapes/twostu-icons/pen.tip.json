@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "canvas": {
+    "width": 24,
+    "height": 24
+  },
+  "shapes": [
+    {
+      "name": "pen.tip",
+      "fill": "#000000",
+      "symmetry": false,
+      "circles": [
+        {
+          "id": "c1",
+          "x": 8.076,
+          "y": 13.874,
+          "r": 0.8,
+          "mode": "convex"
+        },
+        {
+          "id": "c2",
+          "x": 10.126,
+          "y": 15.924,
+          "r": 0.8,
+          "mode": "convex"
+        },
+        {
+          "id": "c3",
+          "x": 4.293,
+          "y": 19.707,
+          "r": 0.6,
+          "mode": "convex"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "canvas": {
+    "width": 24,
+    "height": 24
+  },
+  "shapes": [
+    {
+      "name": "pen.body",
+      "fill": "#000000",
+      "symmetry": false,
+      "circles": [
+        {
+          "id": "c1",
+          "x": 18.541,
+          "y": 5.106,
+          "r": 2,
+          "mode": "convex"
+        },
+        {
+          "id": "c2",
+          "x": 18.894,
+          "y": 5.459,
+          "r": 2,
+          "mode": "convex"
+        },
+        {
+          "id": "c3",
+          "x": 12.177,
+          "y": 13.874,
+          "r": 0.8,
+          "mode": "convex"
+        },
+        {
+          "id": "c4",
+          "x": 10.126,
+          "y": 11.823,
+          "r": 0.8,
+          "mode": "convex"
+        }
+      ]
+    }
+  ]
+}

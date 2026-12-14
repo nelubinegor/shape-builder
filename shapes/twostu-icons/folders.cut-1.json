@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "canvas": {
+    "width": 24,
+    "height": 24
+  },
+  "shapes": [
+    {
+      "name": "folders.cut-1",
+      "fill": "#000000",
+      "symmetry": false,
+      "circles": [
+        {
+          "id": "c1",
+          "x": 5.4,
+          "y": 6.4,
+          "r": 0.4,
+          "mode": "convex"
+        },
+        {
+          "id": "c2",
+          "x": 18.6,
+          "y": 6.4,
+          "r": 0.4,
+          "mode": "convex"
+        },
+        {
+          "id": "c3",
+          "x": 18.6,
+          "y": 6.6,
+          "r": 0.4,
+          "mode": "convex"
+        },
+        {
+          "id": "c4",
+          "x": 5.4,
+          "y": 6.6,
+          "r": 0.4,
+          "mode": "convex"
+        }
+      ]
+    }
+  ]
+}

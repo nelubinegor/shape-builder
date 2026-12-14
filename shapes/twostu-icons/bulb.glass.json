@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "canvas": {
+    "width": 24,
+    "height": 24
+  },
+  "shapes": [
+    {
+      "name": "bulb.glass",
+      "fill": "#000000",
+      "symmetry": false,
+      "circles": [
+        {
+          "id": "c1",
+          "x": 12,
+          "y": 9.25,
+          "r": 6.75,
+          "mode": "convex"
+        },
+        {
+          "id": "c2",
+          "x": 16.9,
+          "y": 16.1,
+          "r": 1.5,
+          "mode": "concave"
+        },
+        {
+          "id": "c3",
+          "x": 14.2,
+          "y": 16.6,
+          "r": 0.9,
+          "mode": "convex"
+        },
+        {
+          "id": "c4",
+          "x": 9.8,
+          "y": 16.6,
+          "r": 0.9,
+          "mode": "convex"
+        },
+        {
+          "id": "c5",
+          "x": 7.1,
+          "y": 16.1,
+          "r": 1.5,
+          "mode": "concave"
+        }
+      ]
+    }
+  ]
+}

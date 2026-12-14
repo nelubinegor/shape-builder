@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "canvas": {
+    "width": 24,
+    "height": 24
+  },
+  "shapes": [
+    {
+      "name": "eye.lid-right",
+      "fill": "#000000",
+      "symmetry": false,
+      "circles": [
+        {
+          "id": "c1",
+          "x": 21.75,
+          "y": 12,
+          "r": 1.25,
+          "mode": "convex"
+        },
+        {
+          "id": "c2",
+          "x": 16.55,
+          "y": 16.4,
+          "r": 0.5,
+          "mode": "convex"
+        },
+        {
+          "id": "c3",
+          "x": 12,
+          "y": 12,
+          "r": 5.75,
+          "mode": "concave"
+        },
+        {
+          "id": "c4",
+          "x": 16.55,
+          "y": 7.6,
+          "r": 0.5,
+          "mode": "convex"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "canvas": {
+    "width": 24,
+    "height": 24
+  },
+  "shapes": [
+    {
+      "name": "mail",
+      "fill": "#000000",
+      "symmetry": false,
+      "circles": [
+        {
+          "id": "c1",
+          "x": 4,
+          "y": 7,
+          "r": 2,
+          "mode": "convex"
+        },
+        {
+          "id": "c2",
+          "x": 20,
+          "y": 7,
+          "r": 2,
+          "mode": "convex"
+        },
+        {
+          "id": "c3",
+          "x": 20,
+          "y": 17,
+          "r": 2,
+          "mode": "convex"
+        },
+        {
+          "id": "c4",
+          "x": 4,
+          "y": 17,
+          "r": 2,
+          "mode": "convex"
+        }
+      ]
+    }
+  ]
+}

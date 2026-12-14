@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "canvas": {
+    "width": 24,
+    "height": 24
+  },
+  "shapes": [
+    {
+      "name": "plus",
+      "fill": "#000000",
+      "symmetry": false,
+      "circles": [
+        {
+          "id": "c1",
+          "x": 11,
+          "y": 4,
+          "r": 1,
+          "mode": "convex"
+        },
+        {
+          "id": "c2",
+          "x": 13,
+          "y": 4,
+          "r": 1,
+          "mode": "convex"
+        },
+        {
+          "id": "c3",
+          "x": 14.75,
+          "y": 9.25,
+          "r": 0.75,
+          "mode": "concave"
+        },
+        {
+          "id": "c4",
+          "x": 20,
+          "y": 11,
+          "r": 1,
+          "mode": "convex"
+        },
+        {
+          "id": "c5",
+          "x": 20,
+          "y": 13,
+          "r": 1,
+          "mode": "convex"
+        },
+        {
+          "id": "c6",
+          "x": 14.75,
+          "y": 14.75,
+          "r": 0.75,
+          "mode": "concave"
+        },
+        {
+          "id": "c7",
+          "x": 13,
+          "y": 20,
+          "r": 1,
+          "mode": "convex"
+        },
+        {
+          "id": "c8",
+          "x": 11,
+          "y": 20,
+          "r": 1,
+          "mode": "convex"
+        },
+        {
+          "id": "c9",
+          "x": 9.25,
+          "y": 14.75,
+          "r": 0.75,
+          "mode": "concave"
+        },
+        {
+          "id": "c10",
+          "x": 4,
+          "y": 13,
+          "r": 1,
+          "mode": "convex"
+        },
+        {
+          "id": "c11",
+          "x": 4,
+          "y": 11,
+          "r": 1,
+          "mode": "convex"
+        },
+        {
+          "id": "c12",
+          "x": 9.25,
+          "y": 9.25,
+          "r": 0.75,
+          "mode": "concave"
+        }
+      ]
+    }
+  ]
+}

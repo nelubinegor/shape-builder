@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "canvas": {
+    "width": 24,
+    "height": 24
+  },
+  "shapes": [
+    {
+      "name": "arrow-right",
+      "fill": "#000000",
+      "symmetry": false,
+      "circles": [
+        {
+          "id": "c1",
+          "x": 3,
+          "y": 11,
+          "r": 1,
+          "mode": "convex"
+        },
+        {
+          "id": "c2",
+          "x": 11.185,
+          "y": 9.25,
+          "r": 0.75,
+          "mode": "concave"
+        },
+        {
+          "id": "c3",
+          "x": 12.683,
+          "y": 6.159,
+          "r": 1,
+          "mode": "convex"
+        },
+        {
+          "id": "c4",
+          "x": 20.35,
+          "y": 12,
+          "r": 1,
+          "mode": "convex"
+        },
+        {
+          "id": "c5",
+          "x": 12.683,
+          "y": 17.841,
+          "r": 1,
+          "mode": "convex"
+        },
+        {
+          "id": "c6",
+          "x": 11.185,
+          "y": 14.75,
+          "r": 0.75,
+          "mode": "concave"
+        },
+        {
+          "id": "c7",
+          "x": 3,
+          "y": 13,
+          "r": 1,
+          "mode": "convex"
+        }
+      ]
+    }
+  ]
+}
