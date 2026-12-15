@@ -33,6 +33,11 @@ export const hand: Triple[] = [
   [55.76, 61.97, -3.39], [42.33, 63.12, -4.49], [30.96, 62.47, 1.8], [27.04, 49.75, -7.2],
 ];
 
+/** twostu up-right arrow (icons/src/arrow-up-right.json ×100/24): square corner plus a diagonal stroke. */
+export const arrowUpRight: Triple[] = [
+  [40, 25.42, 4.58], [74.17, 25.83, 5], [74.58, 60, 4.58], [71.25, 60, 4.58], [63.54, 49.71, -3.12], [29.42, 72.93, 4.58], [27.07, 70.58, 4.58], [50.29, 36.46, -3.12], [40, 28.75, 4.58],
+];
+
 // ---- Card suits (the original band-shape presets) ----
 
 export const heart: Triple[] = [[70, 35, 27], [50, 90, 4], [30, 35, 27], [50, 12, -3]];
@@ -80,7 +85,7 @@ export function diamondTriples(): Triple[] {
 
 export const diamond: Triple[] = diamondTriples();
 
-export const iconPresets = { circle, cross, head, hand } as const;
+export const iconPresets = { circle, cross, head, hand, arrowUpRight } as const;
 export const suitPresets = { spade, heart, club, diamond } as const;
 export const presets = { ...iconPresets, ...suitPresets } as const;
 export type PresetName = keyof typeof presets;
