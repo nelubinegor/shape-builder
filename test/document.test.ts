@@ -68,7 +68,7 @@ describe('presets', () => {
   });
 
   it('offers the icons first, then the card suits', () => {
-    expect(presetNames).toEqual(['circle', 'cross', 'head', 'hand', 'arrowUpRight', 'spade', 'heart', 'club', 'diamond']);
+    expect(presetNames).toEqual(['circle', 'cross', 'head', 'hand', 'spade', 'heart', 'club', 'diamond']);
   });
 
   it('a fresh document starts with the circle', () => {
